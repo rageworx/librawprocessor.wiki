@@ -34,7 +34,6 @@
                                        rawproc->getHeight(),
                                        3 );
 			downscaled.clear();
-		}
-	}
+	    }
     }
 ```
