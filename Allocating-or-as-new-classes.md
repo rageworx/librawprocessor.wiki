@@ -33,3 +33,21 @@
         }
     }
 ```
+## Example 3
+* Create a new class, and load from memory pointer.
+* Remember, RAWProcessor not duplicate memory from reference pointer.
+* Don't delete reference memory while RAWProcessor need work.
+```
+    RAWProcessor* rawproc = new RawProcessor();
+    if ( rawproc != NULL )
+    {
+    	rawproc->LoadFromMemory( refrawmem, refrawmemsz, RAWProcessor::LMATRIX_NONE, 1566 );
+    	if ( rawproc->isLoaded() == true )
+    	{
+        	// some works ...
+
+            delete rawproc;
+            rawproc = NULL;
+	}
+    }
+```
