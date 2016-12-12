@@ -20,6 +20,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Usage
 * [Allocating or as new classes](Allocating or as new classes)
-* Get Weight Analysis Report
-* Get Thresholded 8 bit grayscaled vecotors
-* Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors
+* [Get Weight Analysis Report](Get Weight Analysis Report)
+* [Get Thresholded 8 bit grayscaled vecotors](Get Thresholded 8 bit grayscaled vecotors)
+* [Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors](Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors)
