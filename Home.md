@@ -25,5 +25,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * [Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors](Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors)
 
 ## As applied
-* RAW Viewer (in private build)
+* Medi RAW Viewer (in private build)</br>
 ![my blog's image](https://2.bp.blogspot.com/-Mk-n59DOZhw/WE9VWrnhBbI/AAAAAAAANnc/8bsgTt1Rek0rawjUXmtmwONB2veAbGP3ACLcB/s400/rawviewer_v0.6.80.jpg,400)
+* Latest version download at [here](https://github.com/rageworx/prebuiltbinaries/blob/master/medirawviwer/MRawViewer_v0.6.89.179.zip)
