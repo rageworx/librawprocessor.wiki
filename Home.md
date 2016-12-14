@@ -26,11 +26,11 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * [Create a new RAWProcessor from re-scaled with Lanczos3 filter](Create a new RAWProcessor from re-scaled with Lanczos3 filter)
 * [Transform Flip and Rotate](Transform Flip and Rotate)
 
-## Test platforms
-* Windows 32bit
-* Windows 64bit
-* Linux 64bit
-* macOS X 64bit
+## Tested platforms
+* Windows 32bit, MinGW-W64 32bit
+* Windows 64bit, MinGW-W64 64bit
+* Linux 64bit, gcc 64bit
+* macOS X 64bit, gcc 64bit
 
 ## As applied
 * Medi RAW Viewer (in private build)</br>
