@@ -24,6 +24,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * [Get Thresholded 8 bit grayscaled vecotors](Get Thresholded 8 bit grayscaled vecotors)
 * [Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors](Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors)
 * [Create a new RAWProcessor from re-scaled with Lanczos3 filter](Create a new RAWProcessor from re-scaled with Lanczos3 filter)
+* [Transform Flip and Rotate](Transform Flip and Rotate)
 
 ## As applied
 * Medi RAW Viewer (in private build)</br>
