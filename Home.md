@@ -35,4 +35,4 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## As applied
 * Medi RAW Viewer (in private build)</br>
 ![my blog's image](https://2.bp.blogspot.com/-Mk-n59DOZhw/WE9VWrnhBbI/AAAAAAAANnc/8bsgTt1Rek0rawjUXmtmwONB2veAbGP3ACLcB/s400/rawviewer_v0.6.80.jpg,400)
-* Latest version download at [here](https://github.com/rageworx/prebuiltbinaries/tree/master/medirawviwer)
+* Latest version download at [here](https://github.com/rageworx/prebuiltbinaries/tree/master/medirawviewer)
