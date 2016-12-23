@@ -30,8 +30,8 @@
 			}
 
 			newImg = new Fl_RGB_Image( downscaled_raw_buffer,
-                                       rawproc->getWidth(),
-                                       rawproc->getHeight(),
+                                       rawproc->Width(),
+                                       rawproc->Height(),
                                        3 );
 			downscaled.clear();
 	    }
