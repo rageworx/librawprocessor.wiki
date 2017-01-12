@@ -25,6 +25,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * [Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors](Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors)
 * [Create a new RAWProcessor from re-scaled with Lanczos3 filter](Create a new RAWProcessor from re-scaled with Lanczos3 filter)
 * [Transform Flip and Rotate](Transform Flip and Rotate)
+* [Applying Sharpen, Blur Filter](Applying Sharpen or Blur Filter)
+* [Applying Median Filter](Applying Median Filter)
 
 ## Tested platforms
 * Windows 32bit, MinGW-W64 32bit
