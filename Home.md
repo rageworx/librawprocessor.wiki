@@ -35,7 +35,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * macOS X 64bit, gcc 64bit
 
 ## As applied
-* Medi RAW Viewer (open source at https://bitbucket.org/rageworx_applications/rawviewer)
+* Medical RAW Viewer (open source at https://bitbucket.org/rageworx_applications/rawviewer)
 
 ![my blog's image](https://2.bp.blogspot.com/-Mk-n59DOZhw/WE9VWrnhBbI/AAAAAAAANnc/8bsgTt1Rek0rawjUXmtmwONB2veAbGP3ACLcB/s400/rawviewer_v0.6.80.jpg,400)
-* Latest version download at [here](https://github.com/rageworx/prebuiltbinaries/tree/master/medirawviewer)
+* Old versions of prebuilt windows images download availed at [here](https://github.com/rageworx/prebuiltbinaries/tree/master/medirawviewer)
