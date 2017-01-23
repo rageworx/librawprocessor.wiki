@@ -11,3 +11,5 @@
         delete rawp;
     }
 ```
+* Median filter may damage your normal image as like a filter of 'Posterize'.
+* Recommend to use after strong sharpness as increase raised noise signals.
