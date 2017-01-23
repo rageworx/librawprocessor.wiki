@@ -16,7 +16,7 @@
 * Referenced:
   1. Erik Reinhard and Kate Devlin, 'Dynamic Range Reduction Inspired by Photographer Physiology'
      - IEEE Transactions on Visualization and Computer Graphics, 11(1), Jan/Feb 2005.
-  1. [2] Erik Reinhard, 'Parameter estimation for photographic tone reproduction'
+  1. Erik Reinhard, 'Parameter estimation for photographic tone reproduction'
      - Journal of Graphics Tools, vol. 7, no. 1, pp. 45?1, 2003.
 
 ## Re-programmed for librawprocessor
