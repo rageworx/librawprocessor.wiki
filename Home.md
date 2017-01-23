@@ -27,6 +27,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * [Transform Flip and Rotate](Transform Flip and Rotate)
 * [Applying Sharpen, Blur Filter](Applying Sharpen or Blur Filter)
 * [Applying Median Filter](Applying Median Filter)
+* [Adjusting Gamma, Brightness, Contrast](Adjusting Gamma, Brightness, Contrast)
+* [Adjusting Tone Mapping (HDRi)](Adjusting Tone Mapping HDRi)
 
 ## Tested platforms
 * Windows 32bit, MinGW-W64 32bit
