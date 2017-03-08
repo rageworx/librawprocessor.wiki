@@ -29,6 +29,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 * [Applying Median Filter](Applying Median Filter)
 * [Adjusting Gamma, Brightness, Contrast](Adjusting Gamma, Brightness, Contrast)
 * [Adjusting Tone Mapping (HDRi)](Adjusting Tone Mapping HDRi)
+* [Applying CLAHE](Applying CLAHE)
 
 ## Tested platforms
 * Windows 32bit, MinGW-W64 32bit
