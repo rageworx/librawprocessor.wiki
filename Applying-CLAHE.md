@@ -15,18 +15,11 @@
         {
             RAWProcessor::WeightAnalysisReport wreport;
 
-            rawp1->GetAnalysisReport( wreport );
+            wreport.threshold_wide_max = rawp1->MaximumLevel();
+            wreport.threshold_wide_min = 0;
+            unsigned maxv = rawp1->MaximumLevel() + 1;
 
-            if ( wreport.threshold_wide_min  > 100 )
-            {
-                wreport.threshold_wide_min = 100;
-            }
-
-            unsigned maxv = rawp1->MaximumLevel();
-
-            wreport.threshold_wide_max = maxv - 1;
-
-            if ( rawp1->ApplyCLAHE( wreport, 8, maxv, 50.0f ) == true )
+            if ( rawp1->ApplyCLAHE( wreport, 8, maxv , 50.0f ) == true )
             {
                 printf("CLAHE success.\n");
                 rawp1->SaveToFile( "out_clahe_3072h.img" );
