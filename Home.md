@@ -19,17 +19,18 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ~~~~
 
 ## Usage
-* [Allocating or as new classes](Allocating or as new classes)
-* [Get Weight Analysis Report](Get Weight Analysis Report)
-* [Get Thresholded 8 bit grayscaled vecotors](Get Thresholded 8 bit grayscaled vecotors)
-* [Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors](Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors)
-* [Create a new RAWProcessor from re-scaled with Lanczos3 filter](Create a new RAWProcessor from re-scaled with Lanczos3 filter)
-* [Transform Flip and Rotate](Transform Flip and Rotate)
-* [Applying Sharpen, Blur Filter](Applying Sharpen or Blur Filter)
-* [Applying Median Filter](Applying Median Filter)
-* [Adjusting Gamma, Brightness, Contrast](Adjusting Gamma, Brightness, Contrast)
-* [Adjusting Tone Mapping (HDRi)](Adjusting Tone Mapping HDRi)
-* [Applying CLAHE](Applying CLAHE)
+* [Allocating or as new classes](Allocating-or-as-new-classes)
+* [Get Weight Analysis Report](Get-Weight-Analysis-Report)
+* [Get Thresholded 8 bit grayscaled vecotors](Get-Thresholded-8-bit-grayscaled-vecotors)
+* [Create a new Fl_RGB_Image from thresholded 8 bit grayscaled vectors](Create-a-new-Fl_RGB_Image-from-thresholded-8-bit-grayscaled-vectors)
+* [Create a new RAWProcessor from re-scaled with Lanczos3 filter](Create-a-new-RAWProcessor-from-re-scaled-with-Lanczos3-filter)
+* [Transform Flip and Rotate](Transform-Flip-and-Rotate)
+* [Applying Sharpen, Blur Filter](Applying-Sharpen-or-Blur-Filter)
+* [Applying Median Filter](Applying-Median-Filter)
+* [Adjusting Gamma, Brightness, Contrast](Adjusting-Gamma,-Brightness,-Contrast)
+* [Adjusting Tone Mapping (HDRi)](Adjusting-Tone-Mapping-HDRi)
+* [Applying CLAHE](Applying-CLAHE)
+* [Rotating in free degree 0 to 359 ](Rotating-free-degree)
 
 ## Tested platforms
 * Windows 32bit, MinGW-W64 32bit
